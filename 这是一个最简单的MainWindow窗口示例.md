@@ -1,7 +1,7 @@
 
-## Nuget 安装：HeBianGu.Window.Main
+## 1. Nuget 安装：HeBianGu.Window.Main
 
-## 修改MainWindow 继承至h:MainWindow
+## 2. 修改MainWindow 继承至h:MainWindow
 
 ```C#  
 <h:MainWindow x:Class="HeBianGu.Demo.Demo4.MainWindow"
@@ -15,7 +15,7 @@
               mc:Ignorable="d">
 </h:MainWindow>
 ```
-## 修改App.cs 继承至ApplicationBase
+## 3. 修改App.cs 继承至ApplicationBase
 ```C# 
     public partial class App : ApplicationBase
     {
@@ -66,7 +66,7 @@
 
     }
 ```
-## 修改App.xaml，继承至ApplicationBase，去掉StartupUri="MainWindow.xaml"
+## 4.修改App.xaml，继承至ApplicationBase，去掉StartupUri="MainWindow.xaml"
 ```C#  
 <h:ApplicationBase x:Class="HeBianGu.Demo.Demo4.App"
                    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -75,4 +75,4 @@
                    xmlns:local="clr-namespace:HeBianGu.Demo.Demo4">
 </h:ApplicationBase>
 ```
-## 启动程序可以看到主窗口变成MainWindow样式窗口
+## 5.启动程序可以看到主窗口变成MainWindow样式窗口
