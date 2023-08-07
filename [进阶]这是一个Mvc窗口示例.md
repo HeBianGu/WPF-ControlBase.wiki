@@ -222,3 +222,4 @@ Logo="/HeBianGu.General.WpfControlLib;component/Resources/logo.png"
         }
 ```
 ## 10.示例地址HeBianGu.Demo.Demo30
+[HeBianGu.Demo.Demo30](https://github.com/HeBianGu/WPF-ControlBase/tree/master/Source/Demo/HeBianGu.Demo.Demo30)
