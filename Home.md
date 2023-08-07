@@ -8,7 +8,7 @@ Welcome to the WPF-ControlBase wiki!
 
 [【入门】系统控件样式Key介绍](https://github.com/HeBianGu/WPF-ControlBase/wiki/%E3%80%90%E5%85%A5%E9%97%A8%E3%80%91%E7%B3%BB%E7%BB%9F%E6%8E%A7%E4%BB%B6%E6%A0%B7%E5%BC%8FKey%E4%BB%8B%E7%BB%8D)
 
-[【入门】这是一个配置主窗口示例](https://github.com/HeBianGu/WPF-ControlBase/wiki/%E3%80%90%E5%85%A5%E9%97%A8%E3%80%91%E8%BF%99%E6%98%AF%E4%B8%80%E4%B8%AA%E9%85%8D%E7%BD%AE%E4%B8%BB%E7%AA%97%E5%8F%A3%E7%A4%BA%E4%BE%8B)
+[【入门】这是一个注册系统设置的示例](https://github.com/HeBianGu/WPF-ControlBase/wiki/%E3%80%90%E5%85%A5%E9%97%A8%E3%80%91%E8%BF%99%E6%98%AF%E4%B8%80%E4%B8%AA%E9%85%8D%E7%BD%AE%E4%B8%BB%E7%AA%97%E5%8F%A3%E7%A4%BA%E4%BE%8B)
 
 [【入门】这是一个注册主题设置的示例](https://github.com/HeBianGu/WPF-ControlBase/wiki/%E3%80%90%E5%85%A5%E9%97%A8%E3%80%91%E8%BF%99%E6%98%AF%E4%B8%80%E4%B8%AA%E6%B3%A8%E5%86%8C%E4%B8%BB%E9%A2%98%E8%AE%BE%E7%BD%AE%E7%9A%84%E7%A4%BA%E4%BE%8B)
 
