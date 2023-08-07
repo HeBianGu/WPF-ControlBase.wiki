@@ -133,3 +133,8 @@ HeBianGu.Base.WpfBase
             <h:ToggleButtonKeys />
             <h:TreeViewKeys />
 [系统控件样式Key代码位置](https://github.com/HeBianGu/WPF-ControlBase/tree/master/Source/General/HeBianGu.General.WpfControlLib/Custom/System)
+
+
+
+## 示例地址HeBianGu.Demo.Demo3
+[HeBianGu.Demo.Demo2](https://github.com/HeBianGu/WPF-ControlBase/tree/master/Source/Demo/HeBianGu.Demo.Demo2)
