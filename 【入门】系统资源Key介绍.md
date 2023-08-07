@@ -335,3 +335,6 @@ Storyboard="{DynamicResource {x:Static h:StoryBoardKeys.RotateForever3}}"
         public static ComponentResourceKey ColorFlash => new ComponentResourceKey(typeof(StoryBoardKeys), "S.Storyboard.Color.Flash");
     }
 ``` 
+
+## 示例地址HeBianGu.Demo.Demo3
+[HeBianGu.Demo.Demo3](https://github.com/HeBianGu/WPF-ControlBase/tree/master/Source/Demo/HeBianGu.Demo.Demo3)
